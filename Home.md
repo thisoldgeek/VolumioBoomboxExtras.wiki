@@ -16,6 +16,7 @@ This repo can be used as exanples for customizing volumio with your own python c
 * Custom remote control functions -volume up/down; play/pause
 * Rotary encoder - clockwise: volume up; anti-clockwise: volume down;                                         
   button press: play/pause toggle 
+* sockets - vfd_now_playing
 
 
 ## Install volumio
