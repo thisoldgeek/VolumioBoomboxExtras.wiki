@@ -34,7 +34,7 @@ Required updates and installs:
  sudo nano config.txt  
  dtoverlay=gpio-ir,gpio_pin=23 # at end of /boot/config.txt  
  cd /data/plugins/accessory/ir_controller/configurations  
- mkdir Adafruit  
+ mkdir Adafruit # make a directory for your remote control profile  
  cd Adafruit  
  cp ~/VolumioBoomboxExtras/lircd.conf lircd.conf  
  cp ~/VolumioBoomboxExtras/lircrc /home/volumio/.lircrc  
