@@ -1,1 +1,13 @@
 # Welcome to the VolumioBoomboxExtras wiki!
+I had built a raspberry pi based DIY boombox in 2014 that I wanted to update to current software in March, 2020.
+One of the options was using Volumio 2.7 for the base install. Volumio was feature-rich with must-haves for me:
+* easy base install
+* ability to connect to a wifi network other than your home net, via hostapd
+* AirPlay to play music from IOS devices
+* thousands of web radio stations available
+* a plugin to run Pandora from volumio directly; Spotify also available for Premium subscribers
+* an excellent web-based GUI you can use from computers, tablets or phones
+* a robust community for support
+NOTE: This uses volumio 2.7, which is based on Raspbian Jessie. Debian LTS support for Jessie ends June, 2020. As of March 4, 2020, the volumio team was hard at work getting volumio updated to Raspbian Buster, but it was not yet in general release.
+Install volumio
+Download the software from the Volumio Get Started page and click on/follow the Volumio Quick Start Guide. You can enable/disable SSH access by going to this web page:
