@@ -16,7 +16,7 @@ This repo can be used as exanples for customizing volumio with your own python c
 * Custom remote control functions - boombox_remote_extras.py: changes display brightness 
 * Rotary encoder - clockwise: volume up; anti-clockwise: volume down;                                         
   button press: play/pause toggle 
-* sockets - vfd_now_playing
+* sockets - vfd_now_playing.py: send artist and title to display
 
 
 ## Install volumio
