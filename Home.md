@@ -28,3 +28,5 @@ Required updates and installs:
 
 `sudo pip install pyserial spidev pylirc2 socketIO-client-2`
 
+## Remote
+ Install the Volumio IR Remote Controller: Settings/Plugins/Search Plugins. 
