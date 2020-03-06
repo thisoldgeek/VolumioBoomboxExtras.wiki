@@ -29,3 +29,14 @@ Required updates and installs:
 
 ## Remote
  Install the Volumio IR Remote Controller: Settings/Plugins/Search Plugins. 
+
+ Software settings:
+<pre  style="font-family:arial;font-size:12px;border:1px dashed #CCCCCC;width:99%;height:auto;overflow:auto;background:#f0f0f0;;background-image:URL(http://2.bp.blogspot.com/_z5ltvMQPaa8/SjJXr_U2YBI/AAAAAAAAAAM/46OqEP32CJ8/s320/codebg.gif);padding:0px;color:#000000;text-align:left;line-height:20px;"><code style="color:#000000;word-wrap:normal;"> cd /boot  
+ sudo nano config.txt  
+ dtoverlay=gpio-ir,gpio_pin=23 # at end of /boot/config.txt  
+ cd /data/plugins/accessory/ir_controller/configurations  
+ mkdir Adafruit  
+ cd Adafruit  
+ cp ~/VolumioBoomboxExtras/lircd.conf lircd.conf  
+ cp ~/VolumioBoomboxExtras/lircrc /home/volumio/.lircrc  
+</code></pre>
