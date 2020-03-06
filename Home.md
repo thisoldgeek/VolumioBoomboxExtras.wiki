@@ -12,8 +12,8 @@ One of the options was using Volumio 2.7 for the base install. Volumio was featu
 NOTE: This uses volumio 2.7, which is based on Raspbian Jessie. Debian LTS support for Jessie ends June, 2020. As of March 4, 2020, the volumio team was hard at work getting volumio updated to Raspbian Buster, but it was not yet in general release.
 
 This repo can be used as exanples for customizing volumio with your own python code for:
-* GPIO - lights_to_music.py (eg., toggles GPIO pin on/off)
-* Custom remote control functions - lircrc: volume up/down; play/pause
+* GPIO - boombox_remote_extras.py: toggles GPIO pin on/off
+* Custom remote control functions - boombox_remote_extras.py: changes display brightness 
 * Rotary encoder - clockwise: volume up; anti-clockwise: volume down;                                         
   button press: play/pause toggle 
 * sockets - vfd_now_playing
