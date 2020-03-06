@@ -41,5 +41,5 @@ Required updates and installs:
 </code></pre>
 
 To complete the remote control setup, return to Volumio:  
-Settings/plugins/Installed Plugins/IR Remote ControllerSettings. 
+Settings/plugins/Installed Plugins/IR Remote Controller/Settings. 
 Pick the profile for Adafruit (your remote control directory name) and click save.
