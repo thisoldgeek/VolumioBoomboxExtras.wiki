@@ -16,3 +16,11 @@ NOTE: This uses volumio 2.7, which is based on Raspbian Jessie. Debian LTS suppo
 Download the software from the [Volumio Get Started](https://volumio.org/get-started/) page and click on/follow the Volumio Quick Start Guide. You can enable/disable SSH access by going to this web page:
 
 `http://volumio.local/dev/`
+
+## Custom Software
+Required updates and installs:
+`sudo apt-get update`
+`sudo apt-get install lirc git-core`
+`sudo apt-get install python-dev liblircclient-dev python-pip `
+`sudo apt-get install python-mpd`
+`sudo pip install pyserial spidev pylirc2 socketIO-client-2`
