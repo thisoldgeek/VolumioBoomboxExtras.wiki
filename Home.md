@@ -1,4 +1,4 @@
-# Welcome to the VolumioBoomboxExtras wiki!
+# VolumioBoomboxExtras wiki
 I had built a raspberry pi based DIY boombox in 2014 that I wanted to update to current software in March, 2020.
 One of the options was using Volumio 2.7 for the base install. Volumio was feature-rich with must-haves for me:
 * easy base install
