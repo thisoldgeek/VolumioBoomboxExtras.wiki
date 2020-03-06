@@ -14,7 +14,7 @@ NOTE: This uses volumio 2.7, which is based on Raspbian Jessie. Debian LTS suppo
 This repo can be used as exanples for customizing volumio with your own python code for:
 * GPIO - lights_to_music.py (eg., toggles GPIO pin on/off)
 * Custom remote control functions -volume up/down; play/pause
-* Rotary encoder - clockwise: volume up; anti-clockwise: volume down; 
+* Rotary encoder - clockwise: volume up; anti-clockwise: volume down;                                         
   button press: play/pause toggle 
 
 
