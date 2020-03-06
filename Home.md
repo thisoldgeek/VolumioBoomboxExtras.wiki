@@ -40,3 +40,7 @@ Required updates and installs:
  cp ~/VolumioBoomboxExtras/lircd.conf lircd.conf  
  cp ~/VolumioBoomboxExtras/lircrc /home/volumio/.lircrc  
 </code></pre>
+
+To complete the remote control setup, return to Volumio: 
+> Settings/plugins/Installed Plugins/IR Remote ControllerSettings. 
+Pick the profile for Adafruit (your remote control directory name) and click save.
