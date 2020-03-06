@@ -20,13 +20,10 @@ Download the software from the [Volumio Get Started](https://volumio.org/get-sta
 ## Custom Software
 Required updates and installs:
 
-`sudo apt-get update`
-
-`sudo apt-get install lirc git-core`
-
-`sudo apt-get install python-dev liblircclient-dev python-pip `
-
-`sudo pip install pyserial spidev pylirc2 socketIO-client-2`
+`sudo apt-get update                                                                                          `
+`sudo apt-get install lirc git-core                                                                              `
+`sudo apt-get install python-dev liblircclient-dev python-pip                                                    `
+`sudo pip install pyserial spidev pylirc2 socketIO-client-2                                                      `
 
 ## Remote
  Install the Volumio IR Remote Controller: Settings/Plugins/Search Plugins. 
