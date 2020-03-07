@@ -1,4 +1,4 @@
-# VolumioBoomboxExtras wiki
+# Volumio Boombox Extras wiki
 This repo contains add-on python scripts and files for volumio that offer extra functionality. These are functions that you might find in an internet music player:
 * remote control GPIO on a raspberry pi
 * rotary encoder used as a volume control and push-button for pause/play
