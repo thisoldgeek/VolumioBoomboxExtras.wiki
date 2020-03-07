@@ -13,10 +13,10 @@ NOTE: This uses volumio 2.7, which is based on Raspbian Jessie. Debian LTS suppo
 
 This repo can be used as exanples for customizing volumio with your own python code for:
 * GPIO - boombox_remote_extras.py: toggles GPIO pin on/off
-* Custom remote control functions - boombox_remote_extras.py: changes display brightness 
-* Rotary encoder - clockwise: volume up; anti-clockwise: volume down;                                         
+* Custom remote control functions - remote_extras.py: changes display brightness 
+* Rotary encoder - volumio_dial.py: uses sockets, clockwise: volume up; anti-clockwise: volume down;                                         
   button press: play/pause toggle 
-* sockets - vfd_now_playing.py: send artist and title to display
+* sockets - vfd_now_playing.py: from getState, send artist and title to display
 
 
 ## Install volumio
