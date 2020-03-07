@@ -54,7 +54,6 @@ Required updates and installs:
  mkdir Adafruit # make a directory for your remote control profile  
  cd Adafruit  
  cp ~/VolumioBoomboxExtras/lircd.conf lircd.conf  
- cp ~/VolumioBoomboxExtras/lircrc /home/volumio/.lircrc  
 </code></pre>
 
 To complete the remote control setup, return to Volumio:  
