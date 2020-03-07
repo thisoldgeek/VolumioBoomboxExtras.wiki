@@ -1,4 +1,9 @@
 # VolumioBoomboxExtras wiki
+This repo contains add-on python scripts and files for volumio that offer extra functionality. These are functions that you might find in an internet music player:
+* remote control GPIO on a raspberry pi
+* rotary encoder used as a volume control and push-button for pause/play
+* an SPI display, in this case a VFD
+
 I had built a raspberry pi based DIY boombox in 2014 that I wanted to update to current software in March, 2020.
 One of the options was using Volumio 2.7 for the base install. Volumio was feature-rich with must-haves for me:
 * easy base install
