@@ -61,5 +61,17 @@ Settings/plugins/Installed Plugins/IR Remote Controller/Settings.
 Pick the profile for Adafruit (your remote control directory name) and click save.
 
 ## Install Three Systemctl Units
-To make the python scripts startup automatically at boot, install system services using the following *.txt files:
-* 
+To make the python scripts startup automatically at boot, install system services using the following .txt files:
+* vfd_systemctl_service.txt
+* remote_extras_systemctl_service.txt
+* volumio_dial_systemctl_service.txt
+Each of these txt files has commands you must perform to install the systemctl unit.
+
+Example from vfd_systemctl_service.txt:
+
+<pre  style="font-family:arial;font-size:12px;border:1px dashed #CCCCCC;width:99%;height:auto;overflow:auto;background:#f0f0f0;;background-image:URL(http://2.bp.blogspot.com/_z5ltvMQPaa8/SjJXr_U2YBI/AAAAAAAAAAM/46OqEP32CJ8/s320/codebg.gif);padding:0px;color:#000000;text-align:left;line-height:20px;"><code style="color:#000000;word-wrap:normal;"> # sudo cp ~/VolumioBoomboxExtras/vfd_systemctl_service.txt /etc/systemd/system/vfd_now_playing.service   
+ # sudo chmod 644 /etc/systemd/system/vfd_now_playing.service  
+ # sudo systemctl daemon-reload  
+ # sudo systemctl enable vfd_now_playing  
+ # sudo systemctl restart vfd_now_playing  
+</code></pre>
