@@ -32,7 +32,13 @@ Required updates and installs:
  sudo apt-get install lirc git-core  
  sudo apt-get install python-dev liblircclient-dev python-pip    
  sudo pip install pyserial spidev pylirc2 socketIO-client-2  
+ cd ~
+ mkdir VolumioBoomboxExtras
+ cd VolumioBoomboxExtras
+ git clone https://github.com/thisoldgeek/VolumioBoomboxExtras
 </code></pre>
+
+
 
 ## Remote
  Install the Volumio IR Remote Controller: Settings/Plugins/Search Plugins. 
@@ -54,3 +60,7 @@ Required updates and installs:
 To complete the remote control setup, return to Volumio:  
 Settings/plugins/Installed Plugins/IR Remote Controller/Settings.                                        
 Pick the profile for Adafruit (your remote control directory name) and click save.
+
+## Install Three Systemctl Units
+To make the python scripts startup automatically at boot, install system services using the following *.txt files:
+* 
