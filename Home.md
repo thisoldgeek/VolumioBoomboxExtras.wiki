@@ -35,8 +35,9 @@ Download the software from the [Volumio Get Started](https://volumio.org/get-sta
 * Rotary Encoder - Clockwise = GPIO 17; Anti-Clockwise = 27; Push Button = 22
 * SPI/VFD - 
 
-<img src="https://github.com/thisoldgeek/VolumioBoomboxExtras/blob/master/IMG_0230.jpg" width="250" height="250">
 <img src="https://github.com/thisoldgeek/VolumioBoomboxExtras/blob/master/Samsung_VFD_Wiring.png" width="500" height="250">
+<img src="https://github.com/thisoldgeek/VolumioBoomboxExtras/blob/master/IMG_0230.jpg" width="500" height="250">
+
 
 ## Custom Software
 Required updates and installs:
