@@ -36,7 +36,6 @@ Download the software from the [Volumio Get Started](https://volumio.org/get-sta
 * SPI/VFD - 
 
 ![](http://github/thisoldgeek/VolumioBoomboxExtras/IMG_0230.jpg)
-
 ## Custom Software
 Required updates and installs:
 
