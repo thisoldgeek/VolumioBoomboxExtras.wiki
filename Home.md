@@ -14,7 +14,10 @@ One of the options was using Volumio 2.7 for the base install. Volumio was featu
 * an excellent web-based GUI you can use from computers, tablets or phones
 * a robust community for support
 
-NOTE: This uses volumio 2.7, which is based on Raspbian Jessie. Debian LTS support for Jessie ends June, 2020. As of March 4, 2020, the volumio team was hard at work getting volumio updated to Raspbian Buster, but it was not yet in general release.
+NOTE: This was tested to run on  volumio 2.7, which is based on Raspbian Jessie. Debian LTS support for Jessie ends June, 2020. As of March 4, 2020, the volumio team was hard at work getting volumio updated to Raspbian Buster, but it was not yet in general release.
+
+NOTE FOR HIFIBERRY USERS:
+Versions of volumio in late 2019 and early 2020 do NOT work with Hifiberry DAC Plus/Amp 2. [See this discussion on the volumio forum.](https://forum.volumio.org/hifiberry-dac-pro-sound-t13551.html) The problem appears to occur with at least volumio 2.692 through 2.729. Hifiberry does work in 2.619. 
 
 This repo can be used as exanples for customizing volumio with your own python code for:
 * GPIO - remote_extras.py: toggles GPIO pin on/off
