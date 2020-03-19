@@ -20,6 +20,8 @@ This was tested to run on  volumio 2.7, which is based on Raspbian Jessie. Debia
 ## Note For Hifiberry Users:
 Versions of volumio in late 2019 and early 2020 do NOT work with Hifiberry DAC Plus/Amp 2. [See this discussion on the volumio forum.](https://forum.volumio.org/hifiberry-dac-pro-sound-t13551.html) The problem appears to occur with at least volumio 2.692 through 2.729. Hifiberry does work in 2.619. 
 
+For Hifiberry installation tips, see:[Amp 2 Settings with Volumio](https://support.hifiberry.com/hc/en-us/community/posts/360002286557-AMP2-Settings-with-Volumio) 
+
 This repo can be used as exanples for customizing volumio with your own python code for:
 * GPIO - remote_extras.py: toggles GPIO pin on/off
 * Custom remote control functions - remote_extras.py: changes display brightness 
