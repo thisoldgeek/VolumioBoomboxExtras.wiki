@@ -18,7 +18,7 @@ One of the options was using Volumio 2.7 for the base install. Volumio was featu
 This was tested to run on  volumio 2.7, which is based on Raspbian Jessie. Debian LTS support for Jessie ends June, 2020. As of March 4, 2020, the volumio team was hard at work getting volumio updated to Raspbian Buster, but it was not yet in general release.
 
 ## Note For Hifiberry Users:
-Versions of volumio in late 2019 and early 2020 do NOT work with Hifiberry DAC Plus/Amp 2. [See this discussion on the volumio forum.](https://forum.volumio.org/hifiberry-dac-pro-sound-t13551.html) The problem appears to occur with at least volumio 2.692 through 2.729. Hifiberry does work in 2.619. 
+Versions of volumio in late 2019 and early 2020 do NOT work with Hifiberry DAC Plus/Amp 2. [See this discussion on the volumio forum.](https://forum.volumio.org/hifiberry-dac-pro-sound-t13551.html) The problem appears to occur with at least volumio 2.692 through 2.729. Hifiberry does work in 2.619. You can find [a list of downloads for older volumio releases here](https://forum.volumio.org/older-volumio-versions-img-files-t7009.html)
 
 For Hifiberry installation tips, see:[Amp 2 Settings with Volumio](https://support.hifiberry.com/hc/en-us/community/posts/360002286557-AMP2-Settings-with-Volumio) 
 
