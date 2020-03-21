@@ -53,7 +53,6 @@ Required updates and installs:
  sudo apt-get install python-dev liblircclient-dev python-pip python-mpd    
  sudo pip install pyserial spidev pylirc2 socketIO-client-2  
  cd ~
- cd VolumioBoomboxExtras
  git clone https://github.com/thisoldgeek/VolumioBoomboxExtras
 </code></pre>
 
