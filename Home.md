@@ -49,7 +49,7 @@ Download the software from the [Volumio Get Started](https://volumio.org/get-sta
 Required updates and installs:
 
 <pre  style="font-family:arial;font-size:12px;border:1px dashed #CCCCCC;width:99%;height:auto;overflow:auto;background:#f0f0f0;;background-image:URL(http://2.bp.blogspot.com/_z5ltvMQPaa8/SjJXr_U2YBI/AAAAAAAAAAM/46OqEP32CJ8/s320/codebg.gif);padding:0px;color:#000000;text-align:left;line-height:20px;"><code style="color:#000000;word-wrap:normal;"> sudo apt-get update  
- sudo apt-get install lirc git-core rpi.gpio
+ sudo apt-get install lirc git-core rpi.gpio python-lirc
  sudo apt-get install python-dev liblircclient-dev python-pip python-mpd    
  sudo pip install pyserial spidev pylirc2 socketIO-client-2  
  cd ~
