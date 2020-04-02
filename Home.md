@@ -23,7 +23,7 @@ Versions of volumio in late 2019 and early 2020 do NOT work with Hifiberry DAC P
 For Hifiberry installation tips, see:[Amp 2 Settings with Volumio](https://support.hifiberry.com/hc/en-us/community/posts/360002286557-AMP2-Settings-with-Volumio) 
 
 ## LCD Display Note:
-This git has software for running a Samsung 2 Line x 20 Character VFD. These are very hard to find and expensive if you can find one. If you want to use a character LCD, refer to the [github by dhrone](https://github.com/dhrone/pydPiper)
+This git has software for running a Samsung 2 Line x 20 Character VFD. These are very hard to find and expensive if you can find one. If you want to use a character LCD, see the [github by dhrone.](https://github.com/dhrone/pydPiper)
 
 This repo can be used as exanples for customizing volumio with your own python code for:
 * GPIO - remote_extras.py: toggles GPIO pin on/off
