@@ -70,7 +70,7 @@ Required updates and installs:
  cd /boot  
  sudo nano userconfig.txt
  dtparam=spi=on     # VFD SPI
- dtoverlay=gpio-ir,gpio_pin=18 # IR Remote Control In
+ dtoverlay=gpio-ir,gpio_pin=25 # IR Remote Control In
 
  cd /data/plugins/accessory/ir_controller/configurations  
  mkdir Adafruit # make a directory for your remote control profile  
