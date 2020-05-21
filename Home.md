@@ -39,7 +39,7 @@ Download the software from the [Volumio Get Started](https://volumio.org/get-sta
 
 `http://volumio.local/dev/`
 
-## GPIO Pin Assignments
+## GPIO Pin Assignments NEEDS UPDATING!!
 * IR Remote Input - GPIO 18 and add to /boot/config.txt dtoverlay
 * Rotary Encoder - Clockwise = GPIO 17; Anti-Clockwise = 27; Push Button = 22
 * SPI/VFD - 
