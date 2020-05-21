@@ -83,6 +83,8 @@ To complete the remote control setup, return to Volumio:
 Settings/plugins/Installed Plugins/IR Remote Controller/Settings.                                        
 Pick the profile for Adafruit (your remote control directory name) and click save.
 
+Restart the system.
+
 ## Install Three Systemctl Units
 To make the python scripts startup automatically at boot, install system services using the following .txt files:
 * vfd_systemctl_service.txt
